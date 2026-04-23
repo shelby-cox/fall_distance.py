@@ -3,7 +3,7 @@
 # Date: 04/22/2026
 #Description: Program calculates the distance in meters that an object falls due to gravity.
 
-time: time in seconds
+#time: in seconds
 
 def fall_distance(time):
 
